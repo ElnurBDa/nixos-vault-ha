@@ -1,3 +1,5 @@
+This repo provisions a 3-node HashiCorp Vault HA cluster on NixOS using integrated Raft storage and TLS. It's a reproducible homelab/lab-grade setup — declarative Nix configs for each node, plus a step-by-step runbook covering VM creation, partitioning, TLS PKI generation, init/unseal, and verification. Production hardening notes (auto-unseal, audit logging, snapshots, secrets management) are listed but not implemented.
+
 # Vault HA Cluster on NixOS (VMware) — Setup Guide
 
 Three-node HashiCorp Vault cluster, Raft integrated storage, TLS, on NixOS 25.11
